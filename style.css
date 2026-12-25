@@ -572,3 +572,83 @@ button {
     font-weight: 500;
 }
 
+
+.dox46 {
+    width: 1300px;
+    margin: 120px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dox47 {
+    width: 430px;
+}
+
+.dox47 h2 {
+    font-size: 45px;
+    line-height: 52px;
+}
+
+.dox47 h4 {
+    font-size: 23px;
+    margin-top: 15px;
+}
+
+.dox47 span {
+    font-size: 26px;
+    color: #ffca42;
+}
+
+.dox48 {
+    font-size: 18px;
+    margin-top: 8px;
+}
+
+.dox49 {
+    margin-left: 40px;
+}
+
+.dox50 {
+    width: 380px;
+    height: 292px;
+    background-color: #1b3764;
+    color: white;
+    padding: 30px 35px;
+    margin: 20px 0;
+}
+
+.dox51 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 18px;
+}
+
+.dox51 img {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.dox51 h3 {
+    font-size: 26px;
+}
+
+.dox51 span {
+    font-size: 18px;
+    color: #ffca42;
+}
+
+.dox50 h4 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.dox50 p {
+    font-size: 18px;
+    line-height: 29px;
+    color: #c5d3ea;
+}
+
