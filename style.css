@@ -380,3 +380,27 @@ button {
     line-height: 33px;
     color: #c5d3ea;
 }
+.dox32 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.dox33 {
+    width: 300px;
+    text-align: center;
+}
+
+.dox33 img {
+    height: 100px;
+}
+
+.dox33 h3 {
+    font-size: 26px;
+    margin: 15px 0;
+}
+
+.dox33 p {
+    font-size: 19px;
+    line-height: 29px;
+    color: #969aa0;
+}
