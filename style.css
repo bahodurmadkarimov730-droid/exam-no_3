@@ -95,3 +95,94 @@ button {
     border: none;
     font-size: 20px;
 }
+.dox7 {
+    width: 1255px;
+    margin: 100px auto 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dox8 {
+    width: 580px;
+}
+
+.dox9 {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: white;
+    font-family: Cardo, serif;
+    font-size: 22px;
+}
+
+.dox9 span {
+    width: 35px;
+    height: 3px;
+    background-color: #ffca42;
+}
+
+.dox8 h1 {
+    font-size: 68px;
+    line-height: 78px;
+    color: white;
+    margin: 15px 0 25px;
+}
+
+.dox10 {
+    font-size: 17px;
+    line-height: 28px;
+    color: #c5d3ea;
+}
+
+.dox11 {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin: 42px 0;
+}
+
+.dox11 a {
+    font-family: Cardo, serif;
+    font-size: 19px;
+    color: white;
+    border-bottom: 1px solid white;
+    padding-bottom: 4px;
+}
+
+.dox12 {
+    display: flex;
+    gap: 62px;
+}
+
+.dox13 {
+    position: relative;
+    padding-left: 26px;
+}
+
+.dox13::before {
+    content: "";
+    width: 16px;
+    height: 16px;
+    background-color: #ffca42;
+    border-radius: 50%;
+    position: absolute;
+    left: 0;
+    top: 10px;
+}
+
+.dox13 h3 {
+    font-size: 25px;
+    color: white;
+    margin-bottom: 8px;
+}
+
+.dox13 p {
+    font-size: 16px;
+    color: #c5d3ea;
+}
+
+.dox14 {
+    width: 590px;
+    height: 798px;
+}
