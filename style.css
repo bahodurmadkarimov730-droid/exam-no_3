@@ -761,3 +761,102 @@ button {
     font-family: Inter, Arial, sans-serif;
     font-size: 18px;
 }
+
+.dox59 {
+    background-color: #1b3764;
+    color: white;
+    padding: 90px 0 25px;
+}
+
+.dox60 {
+    width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.dox61 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 20px;
+}
+
+.dox61 img {
+    width: 26px;
+    height: 30px;
+}
+
+.dox61 h2 {
+    font-family: Inter, Arial, sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.dox62 {
+    display: flex;
+    gap: 10px;
+}
+
+.dox62 a {
+    width: 55px;
+    height: 55px;
+    line-height: 53px;
+    text-align: center;
+    border: 1px solid #ffca42;
+    color: white;
+    font-weight: 700;
+}
+
+.dox63 h3,
+.dox64 h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.dox63 a {
+    display: block;
+    font-size: 18px;
+    line-height: 40px;
+    color: #c5d3ea;
+}
+
+.dox63 a::before {
+    content: "•••";
+    color: #ffca42;
+    font-size: 11px;
+    margin: 0 10px;
+}
+
+.dox64 {
+    width: 420px;
+}
+
+.dox65 {
+    display: flex;
+    margin-bottom: 27px;
+}
+
+.dox65 h4 {
+    width: 108px;
+    font-size: 19px;
+}
+
+.dox65 p {
+    width: 240px;
+    font-size: 17px;
+    line-height: 27px;
+    color: #c5d3ea;
+}
+
+.dox66 {
+    text-align: center;
+    font-size: 17px;
+    color: #c5d3ea;
+    margin-top: 75px;
+}
+
+.dox66 b {
+    color: white;
+    font-weight: 500;
+}
