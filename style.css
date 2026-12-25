@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Inter, Arial, sans-serif;
+    background-color: white;
+    color: #1b3764;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: Cardo, serif;
+    font-weight: 400;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    font-family: Cardo, serif;
+    cursor: pointer;
+}
+
+.dox1 {
+    background-color: #1b3764;
+    height: 1109px;
+}
+
+.dox2 {
+    width: 1300px;
+    height: 110px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dox3 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.dox3 img {
+    width: 26px;
+    height: 30px;
+}
+
+.dox3 h2 {
+    font-family: Inter, Arial, sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+    margin-right: 25px;
+}
+
+.dox3 a {
+    width: 45px;
+    height: 45px;
+    line-height: 45px;
+    text-align: center;
+    background-color: white;
+    color: #1b3764;
+    font-weight: 700;
+}
+
+.dox4 {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+}
+
+.dox4 a {
+    font-size: 16px;
+    color: white;
+}
+
+.dox4 .dox5 {
+    color: #ffca42;
+}
+
+.dox4 img {
+    width: 18px;
+    height: 18px;
+}
+
+.dox6 {
+    width: 222px;
+    height: 66px;
+    background-color: #ffca42;
+    color: #1b3764;
+    border: none;
+    font-size: 20px;
+}
